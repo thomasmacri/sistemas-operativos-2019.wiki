@@ -11,7 +11,7 @@ Para iniciar, vamos al Administrador del servidor donde veremos lo siguiente:
   
 Allí vamos a la sección “Servicios de archivos y almacenamiento” y en la nueva ventana desplegable nos dirigimos a la sección “Volúmenes” donde veremos los discos duros instalados en el momento en el servidor:
   
-https://www.solvetic.com/uploads/monthly_07_2018/tutorials-9832-0-26709700-1531738956_thumb.png
+![](https://www.solvetic.com/uploads/monthly_07_2018/tutorials-9832-0-26709700-1531738956_thumb.png)
   
 
   
